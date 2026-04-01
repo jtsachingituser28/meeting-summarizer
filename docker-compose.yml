@@ -1,0 +1,14 @@
+version: "3.8"
+
+services:
+  meeting-summarizer:
+    build: .
+    container_name: meeting-summarizer
+    ports:
+      - "8501:8501"
+    volumes:
+      - ./output:/app/output      # Persist reports
+      - ./sample:/app/sample      # Access sample files
+    environment:
+      - LOG_LEVEL=INFO
+    restart: unless-stopped

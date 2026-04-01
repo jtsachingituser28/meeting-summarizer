@@ -1,0 +1,35 @@
+John: Good morning everyone. Let's get started with our weekly project sync. Sarah, can you give us an update on the frontend progress?
+
+Sarah: Sure. We've completed the login and dashboard modules. The user profile page is about 70 percent done. I should have it finished by Friday. However, we're blocked on the API integration because the backend endpoints aren't ready yet.
+
+John: Got it. Mike, what's the status on the backend API?
+
+Mike: We had some issues with the database migration last week, but those are resolved now. I'll have the user profile and settings endpoints ready by Wednesday. The payment API will take a bit longer, probably by next Monday.
+
+John: That's fine. Sarah, once Mike delivers the endpoints on Wednesday, can you prioritize the API integration?
+
+Sarah: Absolutely. I'll start the integration work on Thursday.
+
+John: Great. Now let's talk about the upcoming client demo. We need to prepare a presentation deck. Lisa, can you please handle that? The demo is scheduled for next Friday.
+
+Lisa: Sure, I'll start working on the slides tomorrow. I'll need screenshots from the current build. Sarah, can you send me those by Wednesday?
+
+Sarah: Will do. I'll take screenshots of all the completed modules and send them over.
+
+John: Perfect. One more thing - we need to finalize the testing plan. Mike, please coordinate with the QA team and make sure we have test cases ready before the demo. This is urgent because the client specifically asked about our testing coverage.
+
+Mike: I'll set up a meeting with QA today. We should have the test plan finalized by Thursday.
+
+John: Action item for everyone: please review the project documentation on the shared drive and update your sections by end of week. Also, I need everyone to log their hours in the timesheet system by Friday.
+
+Lisa: Quick question - should we include the mobile responsive designs in the demo?
+
+John: Good point. Let's skip the mobile version for now and focus on the desktop experience. We can follow up with the mobile demo in the next sprint.
+
+Sarah: Agreed. That will give us more time to polish the desktop UI.
+
+John: Alright, let's wrap up. To summarize the key action items: Mike will deliver the backend APIs by Wednesday, Sarah will handle the integration starting Thursday, Lisa will prepare the demo slides, and Mike will coordinate testing with QA. The deadline for the client demo is next Friday. Any questions?
+
+Everyone: No, we're good.
+
+John: Great. Let's make sure we stay on track. I'll schedule a quick check-in on Wednesday afternoon. Thanks everyone!

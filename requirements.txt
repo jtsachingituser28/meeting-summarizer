@@ -1,0 +1,16 @@
+# Core Dependencies
+SpeechRecognition==3.10.4
+pydub==0.25.1
+spacy==3.7.5
+
+# Web Interface
+streamlit==1.37.0
+
+# Testing
+pytest==8.2.2
+
+# Audio support (pydub backend)
+# NOTE: ffmpeg must be installed separately on your system
+#   Ubuntu/Debian: sudo apt install ffmpeg
+#   macOS:         brew install ffmpeg
+#   Windows:       choco install ffmpeg
